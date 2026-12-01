@@ -4,7 +4,8 @@
 
 
 ⭐**Project Summary**⭐
-* [RelMLLM]([https://github.com/crazyxiaoxi/RGBTVG](https://github.com/Zhao-Tian-yi/RelMLLM))：Beyond Paired Inputs: Learning to Leverage RGB-T Cross-Modal Relations in Multimodal Large Language Models (**AAAI 2027**) ![](https://unv-shield.librian.net/api/unv_shield?repo=Zhao-Tian-yi/RelMLLM&url=https://avatars.githubusercontent.com/u/25134448&scale=0.7)
+* [RelMLLM](https://github.com/Zhao-Tian-yi/RelMLLM)：Beyond Paired Inputs: Learning to Leverage RGB-T Cross-Modal Relations in Multimodal Large Language Models (**AAAI 2027**) ![](https://unv-shield.librian.net/api/unv_shield?repo=Zhao-Tian-yi/RelMLLM&url=https://avatars.githubusercontent.com/u/25134448&scale=0.7)
+* [SEF-DETR](https://github.com/LYT-BUAA/SEF-DETR/))：Breaking Self-Attention Failure: Rethinking Query Initialization for Infrared Small Target Detection (**AAAI 2027**) ![](https://unv-shield.librian.net/api/unv_shield?repo=LYT-BUAA/SEF-DETR&url=https://avatars.githubusercontent.com/u/25134448&scale=0.7)
 * [RGBT-Ground](https://github.com/crazyxiaoxi/RGBTVG)：RGBT-Ground Benchmark: Visual Grounding Beyond RGB in Complex Real-World Scenarios (**ECCV 2026**) ![](https://unv-shield.librian.net/api/unv_shield?repo=crazyxiaoxi/RGBTVG&url=https://avatars.githubusercontent.com/u/25134448&scale=0.7)
 * [NS-FPN](https://github.com/mengduann/NS-FPN)：Seeing Through the Noise: Improving Infrared Small Target Detection and Segmentation from Noise Suppression Perspective (**CVPR 2026**) ![](https://unv-shield.librian.net/api/unv_shield?repo=mengduann/NS-FPN&url=https://avatars.githubusercontent.com/u/25134448&scale=0.7) 
 * [UniRGB-IR](https://github.com/PoTsui99/UniRGB-IR)：UniRGB-IR: A Unified Framework for Visible-Infrared Semantic Tasks via Adapter Tuning (**ACMMM 2025**) ![](https://unv-shield.librian.net/api/unv_shield?repo=PoTsui99/UniRGB-IR&url=https://avatars.githubusercontent.com/u/25134448&scale=0.7) 
